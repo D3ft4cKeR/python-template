@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/venv/bin/python",
+    "python.terminal.activateEnvironment": true,
+    "files.eol": "\n",  // 强制统一换行符
+    "terminal.integrated.defaultProfile.windows": "Git Bash", // Win用bash
+    "terminal.integrated.defaultProfile.linux": "bash"
+}
